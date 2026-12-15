@@ -21,7 +21,7 @@
 
 ### ☾ somewhere between dreams & decay ☽
 
-“a little strange, a little spooky, entirely myself”
+a little strange, a little spooky, entirely myself
 
 ✦ ───────────── 🦇 ───────────── ✦
 
