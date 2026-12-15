@@ -48,7 +48,7 @@ Oh, I'm changing, and I feel more like a ghost
 | ☾ **identity** | nonbinary |
 |✧ **personality** | INFJ-T • 4w5 |
 |  ☥ **aesthetic** | goth / whimsigoth / scene / alt |
-| ♡ **status** | happily taken by my beloved |
+| ♡ **status** | taken by my beloved |
 
 <div align="center">
 
