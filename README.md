@@ -48,6 +48,52 @@
 
 </div>
 
+
+## ♡ my photography
+
+<div align="center">
+
+*little moments captured through my eyes.*
+
+<br>
+
+<table>
+<tr>
+<td align="center">
+<img src="images/IMG_1842.jpg" width="220" alt="Sunset"/>
+<br>☀ golden hour
+</td>
+<td align="center">
+<img src="images/IMG_2431.jpg" width="220" alt="Golden moon"/>
+<br>☾ moonlight
+</td>
+<td align="center">
+<img src="images/IMG_1543.jpg" width="220" alt="Butterfly"/>
+<br>✧ delicate wings
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="images/IMG_1180.jpg" width="220" alt="Bird"/>
+<br>♡ little visitor
+</td>
+<td align="center">
+<img src="images/IMG_2081.jpg" width="220" alt="Mama"/>
+<br>♡ mama
+</td>
+</tr>
+</table>
+
+<br>
+
+✦ ───────────── 🦇 ───────────── ✦
+
+[♡ visit my photography Instagram](https://www.instagram.com/creepy_capybara/)
+
+</div>
+
+
+
 ## ☾ elsewhere on the internet
 
 <div align="center">
