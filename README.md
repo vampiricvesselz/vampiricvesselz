@@ -21,7 +21,7 @@
 
 ### ☾ somewhere between dreams & decay ☽
 
-a little strange, a little spooky, entirely myself
+Oh, I'm changing, and I feel more like a ghost
 
 ✦ ───────────── 🦇 ───────────── ✦
 
