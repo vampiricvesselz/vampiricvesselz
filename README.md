@@ -21,7 +21,7 @@
 
 ### ☾ somewhere between dreams & decay ☽
 
-*“a little strange, a little spooky, entirely myself.”*
+“a little strange, a little spooky, entirely myself”
 
 ✦ ───────────── 🦇 ───────────── ✦
 
@@ -32,7 +32,11 @@
 
 
 
+<div align="center">
+
 ## ♡ a little about me
+
+</div>
 
 <div align="center">
 
@@ -42,43 +46,44 @@
 | 🎃 **age** | 25 |
 | ♡ **pronouns** | she/her • they/them |
 | ☾ **identity** | nonbinary |
-| ✧ **personality** | INFJ-T • 4w5 |
-| 🖤 **aesthetic** | goth / whimsigoth / scene / alt |
+|✧ **personality** | INFJ-T • 4w5 |
+|  ☥ **aesthetic** | goth / whimsigoth / scene / alt |
 | ♡ **status** | happily taken by Michael |
-
-</div>
-
-
-## ♡ my photography
 
 <div align="center">
 
-*little moments captured through my eyes.*
+## 𓂀 my photography
+
+</div>
+
+<div align="center">
+
+little moments captured through my eyes
 
 <br>
 
 <table>
 <tr>
 <td align="center">
-<img src="images/IMG_1842.jpg" width="220" alt="Sunset"/>
+<img src="IMG_1842.JPG" width="220" alt="Sunset"/>
 <br>☀ golden hour
 </td>
 <td align="center">
-<img src="images/IMG_2431.jpg" width="220" alt="Golden moon"/>
+<img src="IMG_2431.JPG" width="220" alt="Golden moon"/>
 <br>☾ moonlight
 </td>
 <td align="center">
-<img src="images/IMG_1543.jpg" width="220" alt="Butterfly"/>
+<img src="IMG_1543.JPG" width="220" alt="Butterfly"/>
 <br>✧ delicate wings
 </td>
 </tr>
 <tr>
 <td align="center">
-<img src="images/IMG_1180.jpg" width="220" alt="Bird"/>
+<img src="IMG_1180.JPG" width="220" alt="Bird"/>
 <br>♡ little visitor
 </td>
 <td align="center">
-<img src="images/IMG_2081.jpg" width="220" alt="Mama"/>
+<img src="IMG_2081.JPG" width="220" alt="Mama"/>
 <br>♡ mama
 </td>
 </tr>
@@ -88,7 +93,7 @@
 
 ✦ ───────────── 🦇 ───────────── ✦
 
-[♡ visit my photography Instagram](https://www.instagram.com/creepy_capybara/)
+[Photography Instagram](https://www.instagram.com/capybara.captures/)
 
 </div>
 
@@ -98,19 +103,19 @@
 
 <div align="center">
 
-[♡ Rentry](https://rentry.co/vampiricvesselz)
+[Rentry](https://rentry.co/vampiricvesselz)
 
-[♡ TikTok](https://www.tiktok.com/@vampiricvessel)
+[TikTok](https://www.tiktok.com/@vampiricvessel)
 
-[♡ Instagram](https://www.instagram.com/creepy_capybara/)
+[Instagram](https://www.instagram.com/creepy_capybara/)
 
 </div>
 
-## 🖤 a little reminder
+##  a little reminder
 
 <div align="center">
 
-*“there is beauty in being a little different.”*
+there is beauty in being a little different :)
 
 ✧･ﾟ: *✧･ﾟ:* 　　 *:･ﾟ✧*:･ﾟ✧
 
