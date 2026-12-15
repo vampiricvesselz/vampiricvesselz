@@ -1,16 +1,76 @@
-## Hi there 👋
 
 <!--
-**vampiricvesselz/vampiricvesselz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  vampiricvesselz - personal GitHub profile
+  A little corner of the internet ♡
 -->
+
+
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:100817,35:35163f,70:52203e,100:100817&height=190&section=header&text=VampiricVesselz&fontSize=48&fontColor=FF9D24&fontAlignY=40&animation=fadeIn" width="100%"/>
+
+<br>
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/429.png" width="125" alt="Mismagius"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/197.png" width="125" alt="Umbreon"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/302.png" width="125" alt="Sableye"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/354.png" width="125" alt="Banette"/>
+
+<br>
+
+### ☾ somewhere between dreams & decay ☽
+
+*“a little strange, a little spooky, entirely myself.”*
+
+✦ ───────────── 🦇 ───────────── ✦
+
+</div>
+
+
+
+
+
+
+## ♡ a little about me
+
+<div align="center">
+
+| | |
+|:---|:---|
+| 🦇 **name** | Steph |
+| 🎃 **age** | 25 |
+| ♡ **pronouns** | she/her • they/them |
+| ☾ **identity** | nonbinary |
+| ✧ **personality** | INFJ-T • 4w5 |
+| 🖤 **aesthetic** | goth / whimsigoth / scene / alt |
+| ♡ **status** | happily taken by Michael |
+
+</div>
+
+## ☾ elsewhere on the internet
+
+<div align="center">
+
+[♡ Rentry](https://rentry.co/vampiricvesselz)
+
+[♡ TikTok](https://www.tiktok.com/@vampiricvessel)
+
+[♡ Instagram](https://www.instagram.com/creepy_capybara/)
+
+</div>
+
+## 🖤 a little reminder
+
+<div align="center">
+
+*“there is beauty in being a little different.”*
+
+✧･ﾟ: *✧･ﾟ:* 　　 *:･ﾟ✧*:･ﾟ✧
+
+thank you for visiting!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:170d24,50:38204d,100:17101f&height=100&section=footer" width="100%"/>
+
+</div>
+
