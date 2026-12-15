@@ -48,7 +48,7 @@
 | ☾ **identity** | nonbinary |
 |✧ **personality** | INFJ-T • 4w5 |
 |  ☥ **aesthetic** | goth / whimsigoth / scene / alt |
-| ♡ **status** | happily taken by Michael |
+| ♡ **status** | happily taken by my beloved |
 
 <div align="center">
 
@@ -77,6 +77,7 @@ little moments captured through my eyes
 <br>✧ delicate wings
 </td>
 </tr>
+
 <tr>
 <td align="center">
 <img src="IMG_1180.JPG" width="220" alt="Bird"/>
@@ -84,7 +85,11 @@ little moments captured through my eyes
 </td>
 <td align="center">
 <img src="IMG_2081.JPG" width="220" alt="Mama"/>
-<br>♡ mama
+<br>₍^. .^₎⟆ mama
+</td>
+<td align="center">
+<img src="IMG_3015.JPG" width="220" alt="New photo"/>
+<br>♡ another sunset 
 </td>
 </tr>
 </table>
