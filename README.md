@@ -122,7 +122,7 @@ little moments captured through my eyes
 
 there is beauty in being a little different :)
 
-✧･ﾟ: *✧･ﾟ:* 　　 *:･ﾟ✧*:･ﾟ✧
+
 
 thank you for visiting!
 
